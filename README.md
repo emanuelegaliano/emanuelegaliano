@@ -54,7 +54,32 @@ This year's courses also have a web version, built with [texweb](https://github.
 ## 📈 GitHub History
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=emanuelegaliano&theme=transparent&hide_border=true" alt="GitHub streak"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/0-profile-details.svg"/>
+    <img src="./profile-summary-card-output/github/0-profile-details.svg" alt="Profile details"/>
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/3-stats.svg"/>
+    <img height="180" src="./profile-summary-card-output/github/3-stats.svg" alt="Stats"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/2-most-commit-language.svg"/>
+    <img height="180" src="./profile-summary-card-output/github/2-most-commit-language.svg" alt="Most commit language"/>
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/4-productive-time.svg"/>
+    <img height="180" src="./profile-summary-card-output/github/4-productive-time.svg" alt="Productive time"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/1-repos-per-language.svg"/>
+    <img height="180" src="./profile-summary-card-output/github/1-repos-per-language.svg" alt="Repos per language"/>
+  </picture>
 </p>
 
 <p align="center">
