@@ -3,13 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://emanuelegaliano.github.io/">
-    <img height="40" src="https://cdn.simpleicons.org/githubpages" alt="Website"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/emanuele-galiano-5806083b0/">
-    <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn"/>
-  </a>
+  <a href="https://emanuelegaliano.github.io/"><img height="40" src="https://emanuelegaliano.github.io/favicon.svg" alt="Website"/></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/emanuele-galiano-5806083b0/"><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn"/></a>
 </p>
 
 <!-- GIF: incolla qui una GIF che ti rappresenta, ad esempio
